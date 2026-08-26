@@ -2,6 +2,6 @@
 image:
   tag: v2
 
-replicaCount: 4
+replicaCount: 3
 
 environment: staging
