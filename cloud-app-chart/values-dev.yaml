@@ -1,6 +1,6 @@
 # Dev environment overrides
 image:
-  tag: v1
+  tag: v2
 
 replicaCount: 1
 
