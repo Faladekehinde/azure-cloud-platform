@@ -1,0 +1,23 @@
+#Terraform
+.terraform/
+
+#Terraform state files
+*.tfstate
+*.tfstate.*
+**/.terraform.lock.hcl
+
+#Terraform crash logs
+crash.log
+crash.*.log
+
+#Terraform plan files
+*.tfplan
+*.plan
+
+#Terraform variable files (if they contain secrets)
+*.tfvars
+*.tfvars.json
+
+#Terraform CLI config
+.terraformrc
+ terraform.rc

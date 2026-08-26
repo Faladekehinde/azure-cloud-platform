@@ -1,0 +1,7 @@
+# Dev environment overrides
+image:
+  tag: v1
+
+replicaCount: 1
+
+environment: dev

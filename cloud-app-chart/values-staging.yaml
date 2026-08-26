@@ -1,0 +1,7 @@
+# Staging environment overrides
+image:
+  tag: v2
+
+replicaCount: 3
+
+environment: staging
